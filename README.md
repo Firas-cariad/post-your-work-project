@@ -29,6 +29,10 @@ Chicago, New York City, and Washington DC.
 - `bikeshare.py` — main analysis script
 - `.gitignore` — excludes large CSV data files from version control
 
+## FAQ
+**Q: What cities are available?**
+A: Chicago, New York City, and Washington DC.
+
 ## Date created
 
 04-05-2026 is the date of created this project and README file.
