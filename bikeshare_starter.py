@@ -106,7 +106,10 @@ def user_stats(df):
     start_time = time.time()
 
     # Display counts of user types
-
+    if 'User Type' in df.columns:
+        print("User Types:")
+        print(df['User Type'].value_counts())
+        print()
 
     # Display counts of gender
 
